@@ -1,0 +1,2 @@
+AIM:
+Create a college information webpage incorporating images,audio,and video using appropriate HTML5 elements and attributes.
