@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transitions and Animations</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 25px;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: navy;
+            color: white;
+            border: 0;
+            transition: background-color .3s, transform .3s;
+        }
+
+        button:hover {
+            background: teal;
+            transform: scale(1.08);
+        }
+
+        .card {
+            width: 220px;
+            padding: 20px;
+            margin-top: 25px;
+            background: #e8f0ff;
+            transition: box-shadow .3s, transform .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 18px #999;
+        }
+
+        .moving {
+            width: 55px;
+            height: 55px;
+            background: orange;
+            position: relative;
+            animation: slide 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes slide {
+            from {
+                left: 0;
+            }
+
+            to {
+                left: 220px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Interactive Interface Elements</h1>
+
+    
+
+    <button type="button">Hover over me</button>
+
+    <article class="card">
+        <h2>Course Card</h2>
+        <p>CSS makes this card interactive.</p>
+    </article>
+
+    <h2>Keyframe Animation</h2>
+
+    <div class="moving" aria-label="Animated square"></div>
+
+</body>
+</html>

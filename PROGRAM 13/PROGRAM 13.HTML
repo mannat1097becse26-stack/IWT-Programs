@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 2rem;
+            background: #183153;
+            color: white;
+        }
+
+        nav {
+            padding: 1rem;
+            background: #e8edf3;
+        }
+
+        nav a {
+            margin-right: 1rem;
+        }
+
+        .layout {
+            display: flex;
+            gap: 1rem;
+            padding: 1rem;
+        }
+
+        article {
+            flex: 3;
+            min-width: 0;
+        }
+
+        aside {
+            flex: 1;
+            background: #f1f1f1;
+            padding: 1rem;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 700px) {
+            .layout {
+                flex-direction: column;
+            }
+
+            header {
+                padding: 1.2rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: .3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Campus News</h1>
+        <p>Latest college updates</p>
+        <p>Chitkara University</p>
+    </header>
+
+    <nav aria-label="News navigation">
+        <a href="#latest">Latest</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main class="layout">
+
+        <article id="latest">
+            <h2>Technology Fest Announced</h2>
+
+            <img src="campus-event.jpg"
+            alt="Students at a campus event">
+
+            <p>The college is preparing for its annual technology festival.</p>
+        </article>
+
+        <aside id="events">
+            <h2>Upcoming Events</h2>
+            <ul>
+                <li>Workshop</li>
+                <li>Hackathon</li>
+                <li>Sports Day</li>
+            </ul>
+        </aside>
+
+    </main>
+    
+
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Catalog</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        .catalog {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .item {
+            flex: 1 1 220px;
+            max-width: 300px;
+            padding: 16px;
+            border: 1px solid #888;
+            border-radius: 8px;
+        }
+
+        .item img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 600px) {
+            .catalog {
+                flex-direction: column;
+            }
+
+            .item {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Food Menu</h1>
+    <p> Chitkara University</p>
+
+    <main class="catalog">
+
+        <article class="item">
+            <img src="pizza.jpg" alt="Vegetable pizza">
+            <h2>Veg Pizza</h2>
+            <p>₹180</p>
+        </article>
+
+        <article class="item">
+            <img src="burger.jpg" alt="Vegetable burger">
+            <h2>Veg Burger</h2>
+            <p>₹90</p>
+        </article>
+
+        <article class="item">
+            <img src="sandwich.jpg" alt="Grilled sandwich">
+            <h2>Sandwich</h2>
+            <p>₹110</p>
+        </article>
+
+    </main>
+
+</body>
+</html>

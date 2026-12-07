@@ -1,0 +1,67 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8"> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<meta name="description" content="An accessible college student portal for academics, student services, announcements and feedback."> 
+<title>Accessible College Student Portal</title> 
+</head> 
+<body bgcolor="lightcyan"> 
+ 
+<header id="top"> 
+<center> 
+<h1><font color="darkblue">COLLEGE STUDENT PORTAL</font></h1> 
+<p><b>Accessible Learning | Equal Opportunities | Student Success</b></p> 
+<p>Welcome to a student-friendly portal designed for easy navigation and inclusive access.</p> 
+</center> 
+<nav aria-label="Main navigation"> 
+<a href="#main-content">Skip to Main Content</a> | 
+<a href="#profile">Student Profile</a> | 
+<a href="#academics">Academics</a> | 
+<a href="#announcements">Announcements</a> | 
+<a href="#feedback">Feedback</a> | 
+<a href="#contact">Contact</a> 
+</nav> 
+<hr> 
+</header> 
+ 
+<main id="main-content" tabindex="-1"> 
+<section id="welcome" aria-labelledby="welcome-heading"> 
+<h2 id="welcome-heading"><font color="darkred">Welcome to Your Digital Campus</font></h2> 
+<p>This portal provides students with academic information, college announcements, student services and feedback facilities.</p> 
+<figure> 
+<img src="https://www.chitkara.edu.in/blogs/wp-content/uploads/2022/07/Higher-Education.jpg" alt="College campus building where students attend classes and academic activities." width="300" height="150"> 
+</figure> 
+<button type="button" onclick="document.getElementById('profile').scrollIntoView()">Open Student Profile</button> 
+<button type="button" onclick="document.getElementById('feedback').scrollIntoView()">Share Feedback</button> 
+</section> 
+<section id="feedback" aria-labelledby="feedback-heading"> 
+<h2 id="feedback-heading"><font color="darkred">Student Feedback Form</font></h2> 
+<p>Your feedback helps improve teaching, campus services and the accessibility of this portal.</p> 
+<form onsubmit="document.getElementById('feedback-status').textContent='Thank you for your feedback. This demonstration does not transmit or save your response.'; return false;"> 
+<fieldset> 
+<legend><b>Share Your Experience</b></legend> 
+ 
+<label for="feedback-rating">How easy was the portal to use? *</label> 
+<select id="feedback-rating" name="feedback-rating" required> 
+<option value="">Select a rating</option> 
+<option>Very Easy</option> 
+<option>Easy</option> 
+<option>Average</option> 
+<option>Difficult</option> 
+</select> 
+<br><br> 
+ 
+<label for="feedback-comments">Suggestions or Accessibility Issues: *</label> 
+<textarea id="feedback-comments" name="feedback-comments" rows="4" cols="40" maxlength="500" required placeholder="Describe your experience or suggestions."></textarea> 
+<br><br> 
+ 
+<button type="submit">Submit Feedback</button> 
+<button type="reset" onclick="document.getElementById('feedback-status').textContent='Feedback form cleared.'">Clear Feedback</button> 
+ 
+<p id="feedback-status" role="status" aria-live="polite">Please submit your comments to see the confirmation message.</p> 
+</fieldset> 
+</form> 
+</section> 
+</body> 
+</html>
