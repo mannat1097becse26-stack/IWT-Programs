@@ -1,0 +1,1 @@
+AIM: Improve the college/student webpage by implementing semantic HTML elements,mesningful labels,alternative text for images,friendly navigation and appropriate accessiblty features to make the webpage usable by a wider range of users.
