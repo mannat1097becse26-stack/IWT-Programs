@@ -1,0 +1,3 @@
+AIM:  Prepare an college course webpage using Suitable
+meta tags, favicon, page semantic elements, headings, and
+basic SEO practices.
