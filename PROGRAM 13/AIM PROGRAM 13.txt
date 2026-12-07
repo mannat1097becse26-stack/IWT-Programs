@@ -1,0 +1,1 @@
+AIM: Develop a responsive  food menu using css flexbox for alignment,spacing,direction,wrapping and sizing.
