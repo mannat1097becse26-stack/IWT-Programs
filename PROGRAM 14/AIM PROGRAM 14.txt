@@ -1,0 +1,3 @@
+AIM: A news portal needs to work a•CrOSS mobile phons, tablets,
+and desktops. Create a responsive webpage using viewport units,
+relative units. breakpoints, and media queries
